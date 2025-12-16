@@ -1,0 +1,29 @@
+{
+  "12-01": { "emoji": "🕯️", "message": "First light", "color": "#6A0DAD" },
+  "12-02": { "emoji": "🎄", "message": "Tree time", "color": "#0B6B3A" },
+  "12-03": { "emoji": "❄️", "message": "Winter magic", "color": "#E8F1F5" },
+  "12-04": { "emoji": "🎁", "message": "Wrap joy", "color": "#C1121F" },
+  "12-05": { "emoji": "☕", "message": "Warm cocoa", "color": "#7B3F00" },
+  "12-06": { "emoji": "🔔", "message": "Jingle bells", "color": "#D4AF37" },
+  "12-07": { "emoji": "🧦", "message": "Cozy socks", "color": "#0B6B3A" },
+
+  "12-08": { "emoji": "🕯️", "message": "Peaceful glow", "color": "#6A0DAD" },
+  "12-09": { "emoji": "🎶", "message": "Sing carols", "color": "#C1121F" },
+  "12-10": { "emoji": "🌟", "message": "Shining hope", "color": "#D4AF37" },
+  "12-11": { "emoji": "🍪", "message": "Bake treats", "color": "#B5651D" },
+  "12-12": { "emoji": "🦌", "message": "Reindeer dreams", "color": "#654321" },
+  "12-13": { "emoji": "🎄", "message": "Trim tree", "color": "#0B6B3A" },
+  "12-14": { "emoji": "❄️", "message": "Snowy night", "color": "#E8F1F5" },
+
+  "12-15": { "emoji": "🕯️", "message": "Quiet joy", "color": "#6A0DAD" },
+  "12-16": { "emoji": "📦", "message": "Secret gifts", "color": "#C1121F" },
+  "12-17": { "emoji": "🎀", "message": "Festive bows", "color": "#D4AF37" },
+  "12-18": { "emoji": "☃️", "message": "Frosty fun", "color": "#A7C7E7" },
+  "12-19": { "emoji": "🕯️", "message": "Gentle glow", "color": "#0B6B3A" },
+  "12-20": { "emoji": "🍷", "message": "Evening cheer", "color": "#7A1E2D" },
+  "12-21": { "emoji": "🌲", "message": "Evergreen calm", "color": "#0B6B3A" },
+
+  "12-22": { "emoji": "🕯️", "message": "Sacred stillness", "color": "#6A0DAD" },
+  "12-23": { "emoji": "✨", "message": "Almost here", "color": "#D4AF37" },
+  "12-24": { "emoji": "🎅", "message": "Christmas Eve", "color": "#C1121F" }
+}

@@ -1,0 +1,64 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background-image: url("image.png");
+  display: flex;
+  background-position: center;
+  background-size: cover;
+
+}
+
+#calendar{
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  justify-items: center;
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+  .card{
+    width: 10%;
+    margin: 1%;
+    padding: 5%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    text-shadow: 2px 2px 2px black;
+    border-radius: 20px;
+
+    border: dashed 5px black;
+    
+
+    h1{
+      margin-bottom: 10px;
+    }
+  }
+
+  .open{
+    border: dashed 5px black;
+  }
+
+  .will-open{
+    border: dashed 5px black;
+    background-color: white;
+
+    h1{
+      font-size: 40px;
+    }
+  }
+
+  .closed{
+    background-color: grey;
+    border: solid 5px black;
+  }
+}
